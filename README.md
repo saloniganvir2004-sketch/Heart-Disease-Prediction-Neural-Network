@@ -1,50 +1,73 @@
-CardioRisk AI – Cardiovascular Screening & Follow-up Support
+<div align="center">
 
-CardioRisk AI is a machine-learning-based cardiovascular screening application designed to help users understand potential heart disease risk indicators through an interactive assessment dashboard.
+🫀 CardioRisk AI
 
-The system uses machine learning models to analyse patient health parameters, compare predictive performance, and provide screening insights with appropriate follow-up guidance.
+Cardiovascular Screening & Follow-up Support
 
-Disclaimer: This application is an educational decision-support tool. It is not clinically validated, does not provide a medical diagnosis, and must not replace professional medical advice.
+An interactive machine-learning platform for cardiovascular risk awareness, predictive analysis, and model intelligence.
 
-Project Overview
+<br>
 
-Cardiovascular diseases are a major public health concern. Early awareness of risk indicators can encourage individuals to seek timely medical evaluation.
+Explore Repository • Report an Issue
 
-CardioRisk AI addresses this problem by combining machine learning, patient assessment, model evaluation, and interactive data visualisation in one application.
+</div>
 
-Key Features
+⸻
 
-* Interactive patient assessment dashboard.
-* Neural Network-based heart disease prediction.
-* Comparison with Logistic Regression and Random Forest.
-* Model evaluation using accuracy, precision, recall, F1-score, and ROC-AUC.
-* Confusion matrix visualisation.
-* Permutation-based feature importance analysis.
-* Screening results with follow-up guidance.
-* Dataset loaded directly into memory without requiring manual dataset downloads.
+01 — Project Vision
 
-Application Screenshots
+Cardiovascular conditions require timely awareness and appropriate medical evaluation. CardioRisk AI explores how machine learning can support that process through an interactive screening interface.
 
-Dashboard Overview
+Rather than presenting only a prediction, the application combines patient assessment, model benchmarking, performance analytics, feature importance, and follow-up guidance in a unified dashboard.
+
+The objective: Transform health parameters into understandable machine-learning insights.
+
+02 — Application Preview
+
+<div align="center">
+
+Dashboard Experience
+
+<img src="assets/screenshots/cardiorisk-dashboard-overview.png" width="95%" alt="CardioRisk AI Dashboard">
 
 Patient Assessment
 
+<img src="assets/screenshots/cardiorisk-patient-assessment.png" width="95%" alt="Patient Assessment">
+
 Screening Results
+
+<img src="assets/screenshots/cardiorisk-screening-results.png" width="95%" alt="Screening Results">
 
 Model Intelligence
 
-Machine Learning Models
+<img src="assets/screenshots/cardiorisk-model-intelligence.png" width="95%" alt="Model Intelligence">
+</div>
 
-The application compares three machine learning approaches:
+03 — Core Capabilities
 
-Model	Purpose
-Neural Network (MLPClassifier)	Learns nonlinear patterns in patient health data
-Logistic Regression	Provides a traditional classification baseline
-Random Forest	Captures nonlinear relationships using an ensemble approach
+Capability	Description
+Patient Assessment	Interactive collection of supported health parameters
+Neural Network Prediction	Machine-learning-based binary classification
+Model Benchmarking	Comparison of three classification algorithms
+Performance Analytics	Accuracy, precision, recall, F1-score and ROC-AUC
+Model Interpretability	Permutation feature importance
+Screening Guidance	Follow-up information alongside prediction results
+Data Efficiency	Runtime dataset retrieval without permanent local storage
 
-Evaluation Metrics
+04 — Machine Learning Engine
 
-The models are evaluated using:
+Three classification approaches are evaluated:
+
+01. Neural Network — MLPClassifier
+Learns nonlinear relationships between input health parameters.
+
+02. Logistic Regression
+Provides a baseline for comparison.
+
+03. Random Forest
+Uses an ensemble of decision trees to capture nonlinear patterns.
+
+Evaluation Framework
 
 * Accuracy
 * Precision
@@ -53,113 +76,96 @@ The models are evaluated using:
 * ROC-AUC
 * Confusion Matrix
 * Stratified Cross-Validation
+* Permutation Feature Importance
 
-The dashboard displays model evaluation results based on the configured dataset split and evaluation process.
+The dashboard displays the results of the configured evaluation process. Metrics can vary with the data split and environment.
 
-Dataset
+05 — System Architecture
 
-Dataset: UCI Statlog Heart Disease Dataset
+             CARDIORISK AI PIPELINE
+                Patient Inputs
+                      |
+                      v
+              Data Validation
+                      |
+                      v
+             Feature Preparation
+                      |
+                      v
+              Model Training
+                      |
+          +-----------+-----------+
+          |           |           |
+          v           v           v
+       Neural       Logistic    Random
+       Network     Regression   Forest
+          |           |           |
+          +-----------+-----------+
+                      |
+                      v
+              Model Evaluation
+                      |
+          +-----------+-----------+
+          |                       |
+          v                       v
+    Feature Analysis       Performance Metrics
+          |                       |
+          +-----------+-----------+
+                      |
+                      v
+             Screening Results
+                      |
+                      v
+             Streamlit Dashboard
 
-* 270 patient records.
-* 13 input features.
-* Binary classification task.
-* Loaded directly into memory from its public source.
-* No permanent dataset copy is required.
+06 — Dataset Intelligence
 
-Technology Stack
+Source: UCI Statlog Heart Disease Dataset
 
-* Python
-* Streamlit
-* Scikit-learn
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* Pytest
+Dataset Property	Details
+Records	270
+Input Features	13
+Target	Binary classification
+Processing	In-memory
+Data Storage	No permanent dataset copy required
 
-System Architecture
+The dataset is retrieved at runtime, avoiding unnecessary dataset files in the repository.
 
-Patient Health Parameters
-          |
-          v
-Data Loading and Validation
-          |
-          v
-Data Preprocessing
-          |
-          v
-Train-Test Split
-          |
-          v
-Machine Learning Models
-          |
-          +--------------------+
-          |                    |
-          v                    v
-    Neural Network       Baseline Models
-          |              Logistic Regression
-          |              Random Forest
-          |                    |
-          +--------------------+
-                   |
-                   v
-            Model Evaluation
-                   |
-                   v
-         Screening Assessment
-                   |
-                   v
-       Follow-up Support Guidance
-                   |
-                   v
-          Streamlit Dashboard
+07 — Technology Stack
 
-Installation and Setup
+Layer	Technologies
+Programming	Python
+Interface	Streamlit
+Machine Learning	Scikit-learn
+Data Processing	Pandas, NumPy
+Visualisation	Plotly
+Testing	Pytest
+Development	Git, GitHub
 
-1. Clone the Repository
+08 — Quick Start
 
 git clone https://github.com/saloniganvir2004-sketch/Heart-Disease-Prediction-Neural-Network.git
-
-2. Navigate to the Project
-
 cd Heart-Disease-Prediction-Neural-Network
-
-3. Create a Virtual Environment
-
 python3 -m venv .venv
-
-4. Activate the Environment
-
 source .venv/bin/activate
-
-5. Install Dependencies
-
 pip install -r requirements.txt
-
-6. Run the Application
-
 streamlit run app.py
 
-The application will open in your browser at:
+Open the application:
 
 http://localhost:8501
 
 Run Tests
 
-Execute the test suite using:
-
 pytest -v
 
-Project Structure
+09 — Repository Structure
 
 Heart-Disease-Prediction-Neural-Network/
 │
 ├── app.py
 ├── requirements.txt
 ├── README.md
-├── .gitignore
-│
-├── Heart_Disease_Prediction_ANN.ipynb
 │
 ├── src/
 │   ├── __init__.py
@@ -170,40 +176,39 @@ Heart-Disease-Prediction-Neural-Network/
 ├── tests/
 │   └── test_model.py
 │
-└── assets/
-    └── screenshots/
-        ├── cardiorisk-dashboard-overview.png
-        ├── cardiorisk-patient-assessment.png
-        ├── cardiorisk-screening-results.png
-        └── cardiorisk-model-intelligence.png
+├── assets/
+│   └── screenshots/
+│
+└── Heart_Disease_Prediction_ANN.ipynb
 
-Responsible Use
+10 — Responsible AI & Limitations
 
-CardioRisk AI is intended for educational and informational purposes.
+CardioRisk AI is an educational machine-learning project, not a clinically validated medical system.
 
-* Predictions should not be interpreted as confirmed diagnoses.
-* Model outputs may contain errors and biases.
-* The dataset is limited and may not represent all populations.
-* Screening results should be reviewed by qualified healthcare professionals.
-* The application is not intended for emergency medical decisions.
+* Predictions are not medical diagnoses.
+* Outputs are not calibrated individual risk probabilities.
+* Dataset limitations may affect generalisation.
+* Results must not be used for treatment or emergency decisions.
+* Personal health concerns should be discussed with qualified healthcare professionals.
 
-Future Enhancements
+11 — Future Development
 
-* External validation using additional cardiovascular datasets.
-* Improved model calibration and explainability.
-* SHAP-based feature interpretation.
-* Enhanced patient history and risk-factor visualisation.
-* More comprehensive model robustness testing.
-* Accessibility and usability improvements.
-
-Author
-
-Saloni Ganvir
-
-MSc Artificial Intelligence & Data Analytics
-
-GitHub: https://github.com/saloniganvir2004-sketch
+* SHAP-based explainability.
+* External dataset validation.
+* Model calibration and robustness evaluation.
+* Improved patient-history analytics.
+* Expanded screening and visualisation capabilities.
 
 ⸻
 
-CardioRisk AI – Applying Machine Learning to Cardiovascular Risk Awareness.
+<div align="center">
+
+Built by Saloni Ganvir
+
+MSc Artificial Intelligence & Data Analytics
+
+GitHub
+
+CardioRisk AI — Making Machine Learning More Understandable.
+
+</div>
